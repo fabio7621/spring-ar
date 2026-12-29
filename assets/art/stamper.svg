@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 198">
+  <defs>
+    <linearGradient id="lacquer">
+      <stop stop-color="#821a10"/><stop offset=".24" stop-color="#eb5633"/><stop offset=".43" stop-color="#dc3720"/><stop offset=".83" stop-color="#aa1a12"/><stop offset="1" stop-color="#721411"/>
+    </linearGradient>
+    <linearGradient id="brass">
+      <stop stop-color="#9f5018"/><stop offset=".19" stop-color="#ffda79"/><stop offset=".38" stop-color="#fff3ad"/><stop offset=".67" stop-color="#e7972a"/><stop offset=".88" stop-color="#ffc355"/><stop offset="1" stop-color="#a54d11"/>
+    </linearGradient>
+    <path id="petal" d="M85 54C69 41 77 30 85 30S101 41 85 54"/>
+  </defs>
+  <g stroke="#702714" stroke-width="2" stroke-linejoin="round">
+    <path fill="#163a65" d="M15 156h140v22c-10 20-131 20-140 0z"/>
+    <path fill="url(#lacquer)" d="M8 142h154v25c-7 18-147 18-154 0Z"/>
+    <path fill="url(#brass)" d="M8 153c14 16 140 16 154 0v8c-14 16-140 16-154 0Z"/>
+    <ellipse fill="#f69e33" cx="85" cy="142" rx="77" ry="16"/>
+    <path fill="url(#lacquer)" d="M17 140c2-13 26-21 46-23 5-15 2-25-8-38C20 34 56 5 85 5s65 29 30 74c-10 13-13 23-8 38 25 3 43 9 46 23-13 13-123 13-136 0Z"/>
+    <path fill="url(#brass)" d="M60 111Q85 116 110 111v11q-25 5-50 0Z"/>
+    <path fill="none" d="M18 139q68 17 135 0" stroke="#ffce6c" stroke-width="4"/>
+  </g>
+  <path fill="none" d="M51 46q2-18 21-28" stroke="#ff9880" stroke-linecap="round" stroke-width="5"/>
+  <g fill="#ffd074">
+    <use href="#petal"/><use href="#petal" transform="rotate(72 85 54)"/><use href="#petal" transform="rotate(144 85 54)"/><use href="#petal" transform="rotate(216 85 54)"/><use href="#petal" transform="rotate(288 85 54)"/>
+    <circle cx="85" cy="54" r="6" fill="#af2719"/>
+  </g>
+</svg>
